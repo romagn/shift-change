@@ -1,0 +1,28 @@
+name: Test report from your setup
+description: What happened when you ran /auto-reset or /auto-load
+labels: [test-report]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Claude Code version
+      placeholder: "2.1.353"
+    validations:
+      required: true
+  - type: dropdown
+    id: global_rules
+    attributes:
+      label: Do you have a global CLAUDE.md with rules such as "ask before acting"?
+      options:
+        - "Yes"
+        - "No"
+        - "Not sure"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What you ran and what happened
+      description: Which scenario from notes/test-scenarios.md, or what you did. Do not paste a real handover file; describe it.
+    validations:
+      required: true
